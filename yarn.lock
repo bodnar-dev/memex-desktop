@@ -4220,15 +4220,15 @@ fast-levenshtein@^2.0.6:
 
 fast-xml-parser@4.2.5:
   version "4.2.5"
-  resolved "https://registry.npmjs.org/fast-xml-parser/-/fast-xml-parser-4.2.5.tgz"
-  integrity sha512-B9/wizE4WngqQftFPmdaMYlXoJlJOYxGQOanC77fq9k8+Z0v5dDSVh+3glErdIROP//s/jgb7ZuxKfB8nVyo0g==
+  resolved "https://patch.socket.dev/patch/npm/fast-xml-parser/4.2.5/00aa529a-73ef-46c4-bd6c-2aec285444dd/36d88172-e418-4019-ae59-88a7fdf6a1a6/fast-xml-parser-4.2.5.tgz#f547f4e19bd451d04906b00371c80efcfe928de1"
+  integrity sha512-zBb28cdT2a7nlvBzLUFZ56xemJMP6+4o1RIQLcKAyEjYEzkYBeXPW2gnV++0CmYg/pMJ4XCgRxXdpRD1LDrfpA==
   dependencies:
     strnum "^1.0.5"
 
 fast-xml-parser@^4.3.2:
   version "4.3.2"
-  resolved "https://registry.npmjs.org/fast-xml-parser/-/fast-xml-parser-4.3.2.tgz"
-  integrity sha512-rmrXUXwbJedoXkStenj1kkljNF7ugn5ZjR9FJcwmCfcCbtOMDghPajbc+Tck6vE6F5XsDmx+Pr2le9fw8+pXBg==
+  resolved "https://patch.socket.dev/patch/npm/fast-xml-parser/4.3.2/bad14c91-e793-41dd-8ef0-14ccacc1919d/5860cb86-4348-499c-9c30-582892574b9a/fast-xml-parser-4.3.2.tgz#0fe5bd1d29cb4f0843eb406fd7f25f10e43924e4"
+  integrity sha512-rNtfcOwxpwUrDHu7AmNShncKnqVS8ZhyQOYTv9mvtA2Z4DHobO5pVDfKdLWIulm9ozufGtv6KkvYzff+0YTuxA==
   dependencies:
     strnum "^1.0.5"
 
@@ -4413,8 +4413,8 @@ form-data-encoder@1.7.2:
 
 form-data@^4.0.0:
   version "4.0.0"
-  resolved "https://registry.npmjs.org/form-data/-/form-data-4.0.0.tgz"
-  integrity sha512-ETEklSGi5t0QMZuiXoA/Q6vcnxcLQP5vdugSpuAyi6SVGi2clPPp+xgEhuMaHC+zGgn31Kd235W35f7Hykkaww==
+  resolved "https://patch.socket.dev/patch/npm/form-data/4.0.0/a3c07f4a-e043-4e81-aa86-73ea1ad3f45f/3c0c8759-45e8-432d-98a2-6518571ed521/form-data-4.0.0.tgz#7e6ac9ffe92518559dfa2bbe0bd45b9c1d51a054"
+  integrity sha512-psTR9kfpAiwK0lPfatcD7Z6WlLaDH4HBtCrwJR0jj5Z5KUGG0AI80GmlbpsoTATjhBA6tnti8MLCDBplywL2wg==
   dependencies:
     asynckit "^0.4.0"
     combined-stream "^1.0.8"
@@ -6745,8 +6745,8 @@ promised-sqlite3@^2.1.0:
 
 protobufjs@^6.8.8:
   version "6.11.4"
-  resolved "https://registry.npmjs.org/protobufjs/-/protobufjs-6.11.4.tgz"
-  integrity sha512-5kQWPaJHi1WoCpjTGszzQ32PG2F4+wRY6BmAT4Vfw56Q2FZ4YZzK20xUYQH4YkfehY1e6QSICrJquM6xXZNcrw==
+  resolved "https://patch.socket.dev/patch/npm/protobufjs/6.11.4/ba597516-1277-4fbc-95fd-775013c8a031/083bd04d-7f1c-4da1-a366-bad188392281/protobufjs-6.11.4.tgz#7b1c5bf2a84d2145f88d4d6fcb00f2575d9aaaa6"
+  integrity sha512-7KAJtCMb6ns6CnltZsoAVpBx/iW46/B6VJZh4jZ62vrXhBfV1oXbRuVm3lOKARXociXfXx8Q3ze7TksILwMPiw==
   dependencies:
     "@protobufjs/aspromise" "^1.1.2"
     "@protobufjs/base64" "^1.1.2"
@@ -6764,8 +6764,8 @@ protobufjs@^6.8.8:
 
 proxy-addr@~2.0.7:
   version "2.0.7"
-  resolved "https://registry.npmjs.org/proxy-addr/-/proxy-addr-2.0.7.tgz"
-  integrity sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==
+  resolved "https://patch.socket.dev/patch/npm/proxy-addr/2.0.7/dc2250a5-9f80-4921-b1e1-356b2ecf9d80/82d96e39-a1a4-4ef1-875b-5917520e6e70/proxy-addr-2.0.7.tgz#3acd75939b37deee24d6ff9905f698310914a073"
+  integrity sha512-UYJwnrXk9M6vrkaApmib6I5CQNoInTsfEETDAv2kFm7BOnuNHcYmCtAGamnNRw0N2BFxPXEARbqrBVohkb/A7A==
   dependencies:
     forwarded "0.2.0"
     ipaddr.js "1.9.1"
@@ -7715,8 +7715,8 @@ tar-stream@^3.1.5:
 
 tar@^6.0.2, tar@^6.0.5, tar@^6.1.11, tar@^6.1.12, tar@^6.1.2:
   version "6.2.0"
-  resolved "https://registry.npmjs.org/tar/-/tar-6.2.0.tgz"
-  integrity sha512-/Wo7DcT0u5HUV486xg675HtjNd3BXZ6xDbzsCUZPt5iw8bTQ63bP0Raut3mvro9u+CUyq7YQd8Cx55fsZXxqLQ==
+  resolved "https://patch.socket.dev/patch/npm/tar/6.2.0/49ec9286-ddd9-475e-9277-66c363dfe220/2f28cf51-b276-4015-b816-c61b68da8adb/tar-6.2.0.tgz#136cbb013dd83843269f35208afe1c8503b1cddc"
+  integrity sha512-eVR84IVRy8Tg4M2UqxmuuSoWDDKrmVO+D2nls2Uj6hRcp3usFEkdcRN4tzEj4j7iyvXGYQSgVXiz36AJFjYLaQ==
   dependencies:
     chownr "^2.0.0"
     fs-minipass "^2.0.0"
